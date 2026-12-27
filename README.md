@@ -35,8 +35,6 @@ Please feel free to clone/fork projects, raise issues and submit PRs if you thin
 <br />
  -->
 
-
-<br />
 <br />
 
 ![Codewars](https://github.r2v.ch/codewars?user=fadhilansyah25&name=true&top_languages=true&stroke=%23b362ff&theme=purple_dark)
